@@ -1,0 +1,15 @@
+@page { size: A4; margin: 8mm; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 13px/1.4 'Anek Bangla', 'Noto Sans Bengali', 'Nirmala UI', sans-serif; color: #062b19; background: #e9f0ea; }
+.bar { padding: 16px; display: flex; gap: 16px; align-items: center; }
+.bar button { font: inherit; font-weight: 700; font-size: 16px; padding: 12px 22px; background: #062b19; color: #fff; border: 0; border-radius: 13px 3px 13px 3px; cursor: pointer; }
+main { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; padding: 0 16px 30px; max-width: 800px; }
+.slip { background: #fff; border: 1px dashed #7d9086; padding: 14px 16px; min-height: 134mm; display: flex; flex-direction: column; break-inside: avoid; }
+.slip header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px; border-bottom: 2px solid #062b19; }
+.slip .logo { width: 92px; height: auto; display: block; }
+.slip header div { text-align: right; } .slip header b { display: block; font-size: 22px; line-height: 1.1; }
+.to { padding: 12px 0; font-size: 15px; } .to h2 { font-size: 19px; line-height: 1.25; } .phone { font-size: 19px; font-weight: 700; letter-spacing: .02em; }
+table { width: 100%; border-collapse: collapse; } td { padding: 4px 0; vertical-align: top; border-top: 1px solid #cfdcd2; } td:first-child { width: 34px; } td:last-child { text-align: right; white-space: nowrap; padding-left: 8px; }
+.due { display: flex; justify-content: space-between; align-items: baseline; border-top: 2px solid #062b19; padding-top: 8px; font-size: 16px; } .due b { font-size: 25px; }
+.slip-note { margin-top: 6px; font-style: italic; } .slip footer { margin-top: auto; padding-top: 10px; color: #486053; white-space: pre; }
+@media print { body { background: none; } .bar { display: none; } main { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; padding: 0; max-width: none; } .slip { min-height: 134mm; } }
